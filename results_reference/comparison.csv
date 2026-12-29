@@ -98,18 +98,18 @@ Table 5,CV RMSE | series | Hybrid | H2,0.331,0.33149,OK
 Table 5,CV RMSE | series | Hybrid | CO,0.181,0.18144,OK
 Table 5,CV RMSE | series | Hybrid | CO2,0.074,0.07352,OK
 Table 5,CV RMSE | series | Hybrid | DME,0.070,0.07025,OK
-Table 5,CV RMSE | composition | Kinetic | H2,0.554,0.55381,OK
-Table 5,CV RMSE | composition | Kinetic | CO,0.424,0.42368,OK
-Table 5,CV RMSE | composition | Kinetic | CO2,0.155,0.15502,OK
-Table 5,CV RMSE | composition | Kinetic | DME,0.182,0.18249,OK
-Table 5,CV RMSE | composition | ANN | H2,1.513,1.51349,OK
-Table 5,CV RMSE | composition | ANN | CO,0.471,0.47144,OK
-Table 5,CV RMSE | composition | ANN | CO2,0.156,0.15626,OK
-Table 5,CV RMSE | composition | ANN | DME,0.143,0.14290,OK
-Table 5,CV RMSE | composition | Hybrid | H2,0.393,0.39340,OK
-Table 5,CV RMSE | composition | Hybrid | CO,0.354,0.35354,OK
-Table 5,CV RMSE | composition | Hybrid | CO2,0.147,0.14711,OK
-Table 5,CV RMSE | composition | Hybrid | DME,0.173,0.17262,OK
+Table 5,CV RMSE | composition | Kinetic | H2,0.541,0.54058,OK
+Table 5,CV RMSE | composition | Kinetic | CO,0.434,0.43450,OK
+Table 5,CV RMSE | composition | Kinetic | CO2,0.152,0.15169,OK
+Table 5,CV RMSE | composition | Kinetic | DME,0.181,0.18058,OK
+Table 5,CV RMSE | composition | ANN | H2,2.003,2.00348,OK
+Table 5,CV RMSE | composition | ANN | CO,0.595,0.59499,OK
+Table 5,CV RMSE | composition | ANN | CO2,0.323,0.32318,OK
+Table 5,CV RMSE | composition | ANN | DME,0.145,0.14460,OK
+Table 5,CV RMSE | composition | Hybrid | H2,0.512,0.51221,OK
+Table 5,CV RMSE | composition | Hybrid | CO,0.432,0.43167,OK
+Table 5,CV RMSE | composition | Hybrid | CO2,0.149,0.14908,OK
+Table 5,CV RMSE | composition | Hybrid | DME,0.171,0.17122,OK
 3.3,ratio ANN series/random | DME,2.3,2.349,OK
 3.3,ratio ANN series/random | DME low,1.8,1.808,OK
 3.3,ratio ANN series/random | DME high,2.8,2.786,OK
@@ -119,17 +119,17 @@ Table 5,CV RMSE | composition | Hybrid | DME,0.173,0.17262,OK
 3.3,ratio ANN/kinetic series | CO,0.60,0.6034,OK
 3.3,ratio ANN/kinetic series | CO low,0.43,0.4334,OK
 3.3,ratio ANN/kinetic series | CO high,0.84,0.8374,OK
-3.3,ratio ANN/kinetic composition | DME,0.78,0.7830,OK
-3.3,ratio ANN/kinetic composition | DME low,0.68,0.6776,OK
-3.3,ratio ANN/kinetic composition | DME high,0.97,0.9677,OK
-3.3,ratio ANN/kinetic composition | H2,2.7,2.733,OK
-3.3,ratio ANN/kinetic composition | H2 low,1.9,1.900,OK
-3.3,ratio ANN/kinetic composition | H2 high,3.8,3.846,OK
+3.3,ratio ANN/kinetic composition | DME,0.80,0.8008,OK
+3.3,ratio ANN/kinetic composition | DME low,0.59,0.5945,OK
+3.3,ratio ANN/kinetic composition | DME high,1.06,1.0587,OK
+3.3,ratio ANN/kinetic composition | H2,3.7,3.706,OK
+3.3,ratio ANN/kinetic composition | H2 low,2.6,2.604,OK
+3.3,ratio ANN/kinetic composition | H2 high,5.2,5.176,OK
 3.3,ratio hybrid/kinetic series | DME,0.70,0.6953,OK
 3.3,ratio hybrid/kinetic series | DME low,0.52,0.5202,OK
 3.3,ratio hybrid/kinetic series | DME high,0.86,0.8567,OK
 3.3,ratio ANN/kinetic random | DME,0.38,0.3765,OK
-3.3,ratio hybrid/kinetic composition | DME,0.95,0.9459,OK
+3.3,ratio hybrid/kinetic composition | DME,0.95,0.9481,OK
 "3.2, 3.3","external RMSE | kinetic, independent | MeOH",0.220,0.21968,OK
 "3.2, 3.3","external RMSE | kinetic, series effect | MeOH",0.188,0.18810,OK
 "3.2, 3.3","external RMSE | kinetic, independent | DME",0.190,0.19014,OK
@@ -167,7 +167,7 @@ Table 6,case study | ANN | RMSE,4.9,4.947,OK
 Table 6,case study | Hybrid | A ref,40.0,39.990,OK
 Table 6,case study | Hybrid | A1,46.6,46.602,OK
 Table 6,case study | Hybrid | B ref,11.4,11.440,OK
-Table 6,case study | Hybrid | B1,23.6,23.650,OK
+Table 6,case study | Hybrid | B1,23.6,23.649,OK
 Table 6,case study | Hybrid | RMSE,2.1,2.067,OK
 3.4,case study | ANN outlet H2 (mol%) | B ref,22.0,22.003,OK
 3.4,case study | Graaf | B ref low,12.4,12.413,OK
@@ -178,3 +178,32 @@ Table 6,case study | Hybrid | RMSE,2.1,2.067,OK
 3.4,optimum CZA fraction | series effect,0.32,0.3150,OK
 3.4,within 1 point | low,0.26,0.2550,OK
 3.4,within 1 point | high,0.41,0.4150,OK
+Table 5,CV RMSE | random | Balanced ANN | H2,0.184,0.18382,OK
+Table 5,CV RMSE | random | Balanced ANN | CO,0.104,0.10447,OK
+Table 5,CV RMSE | random | Balanced ANN | CO2,0.037,0.03692,OK
+Table 5,CV RMSE | random | Balanced ANN | DME,0.030,0.03011,OK
+Table 5,CV RMSE | series | Balanced ANN | H2,0.381,0.38088,OK
+Table 5,CV RMSE | series | Balanced ANN | CO,0.246,0.24627,OK
+Table 5,CV RMSE | series | Balanced ANN | CO2,0.093,0.09320,OK
+Table 5,CV RMSE | series | Balanced ANN | DME,0.108,0.10789,OK
+Table 5,CV RMSE | composition | Balanced ANN | H2,0.606,0.60623,OK
+Table 5,CV RMSE | composition | Balanced ANN | CO,0.546,0.54629,OK
+Table 5,CV RMSE | composition | Balanced ANN | CO2,0.204,0.20390,OK
+Table 5,CV RMSE | composition | Balanced ANN | DME,0.187,0.18721,OK
+3.3,ratio ANN/kinetic composition | CO,1.4,1.369,OK
+3.3,ratio ANN/kinetic composition | CO low,1.0,1.046,OK
+3.3,ratio ANN/kinetic composition | CO high,1.9,1.897,OK
+3.3,ratio ANN/kinetic composition | CO2,2.1,2.131,OK
+3.3,ratio ANN/kinetic composition | CO2 low,1.7,1.659,OK
+3.3,ratio ANN/kinetic composition | CO2 high,2.8,2.805,OK
+3.3,ratio balanced ANN/ANN composition | DME,1.3,1.295,OK
+3.3,ratio balanced ANN/ANN composition | DME low,1.1,1.111,OK
+3.3,ratio balanced ANN/ANN composition | DME high,1.6,1.559,OK
+3.3,ratio balanced ANN series/random | DME,3.6,3.583,OK
+3.3,ratio balanced ANN series/random | DME low,2.5,2.482,OK
+3.3,ratio balanced ANN series/random | DME high,4.6,4.572,OK
+Table 6,case study | Balanced ANN | A ref,43.6,43.645,OK
+Table 6,case study | Balanced ANN | A1,43.2,43.216,OK
+Table 6,case study | Balanced ANN | B ref,18.8,18.848,OK
+Table 6,case study | Balanced ANN | B1,22.2,22.159,OK
+Table 6,case study | Balanced ANN | RMSE,3.6,3.569,OK
