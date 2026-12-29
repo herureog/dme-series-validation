@@ -1,0 +1,410 @@
+quantity,value
+"balanced data - measured, RMSE | H2",0.074349
+"balanced data - measured, RMSE | CO",0.079636
+"balanced data - measured, RMSE | CO2",0.018209
+"balanced data - measured, RMSE | DME",1.6249e-10
+case study RMSE | main,3.569
+case study conversion A ref | main,43.645
+case study conversion A1 | main,43.216
+case study conversion B ref | main,18.848
+case study conversion B1 | main,22.159
+case study outlet H2 B ref | main,9.1304
+case study lowest mole fraction | main,0.62621
+"external, 220-260 C RMSE H2 | main",1.2123
+"external, 220-260 C RMSE CO | main",0.53761
+"external, 220-260 C RMSE CO2 | main",0.1455
+"external, 220-260 C RMSE DME | main",0.084073
+"external, 220-260 C lowest mole fraction | main",-0.0092555
+180-210 C RMSE H2 | main,0.97987
+180-210 C RMSE CO | main,0.49229
+180-210 C RMSE CO2 | main,0.13133
+180-210 C RMSE DME | main,0.067893
+180-210 C lowest mole fraction | main,-0.047387
+270-300 C RMSE H2 | main,1.279
+270-300 C RMSE CO | main,0.5356
+270-300 C RMSE CO2 | main,0.17642
+270-300 C RMSE DME | main,0.36383
+270-300 C lowest mole fraction | main,0.052622
+40-60 bar RMSE H2 | main,2.3435
+40-60 bar RMSE CO | main,1.3283
+40-60 bar RMSE CO2 | main,0.31025
+40-60 bar RMSE DME | main,0.4159
+40-60 bar lowest mole fraction | main,0.31669
+case study RMSE | set 0,7.4362
+case study conversion A ref | set 0,43.412
+case study conversion A1 | set 0,43.044
+case study conversion B ref | set 0,26.666
+case study conversion B1 | set 0,29.708
+case study outlet H2 B ref | set 0,7.5285
+case study lowest mole fraction | set 0,0.28511
+"external, 220-260 C RMSE H2 | set 0",1.0473
+"external, 220-260 C RMSE CO | set 0",0.50262
+"external, 220-260 C RMSE CO2 | set 0",0.16912
+"external, 220-260 C RMSE DME | set 0",0.070401
+"external, 220-260 C lowest mole fraction | set 0",0.084798
+180-210 C RMSE H2 | set 0,0.74151
+180-210 C RMSE CO | set 0,0.34915
+180-210 C RMSE CO2 | set 0,0.15408
+180-210 C RMSE DME | set 0,0.037037
+180-210 C lowest mole fraction | set 0,-0.014963
+270-300 C RMSE H2 | set 0,0.93048
+270-300 C RMSE CO | set 0,0.61673
+270-300 C RMSE CO2 | set 0,0.31958
+270-300 C RMSE DME | set 0,0.38552
+270-300 C lowest mole fraction | set 0,0.21447
+40-60 bar RMSE H2 | set 0,2.3229
+40-60 bar RMSE CO | set 0,1.3569
+40-60 bar RMSE CO2 | set 0,0.31835
+40-60 bar RMSE DME | set 0,0.41731
+40-60 bar lowest mole fraction | set 0,0.36329
+case study RMSE | set 1,3.8114
+case study conversion A ref | set 1,42.015
+case study conversion A1 | set 1,41.627
+case study conversion B ref | set 1,16.17
+case study conversion B1 | set 1,19.364
+case study outlet H2 B ref | set 1,9.7901
+case study lowest mole fraction | set 1,0.32362
+"external, 220-260 C RMSE H2 | set 1",1.2006
+"external, 220-260 C RMSE CO | set 1",0.52735
+"external, 220-260 C RMSE CO2 | set 1",0.13978
+"external, 220-260 C RMSE DME | set 1",0.082413
+"external, 220-260 C lowest mole fraction | set 1",-0.046887
+180-210 C RMSE H2 | set 1,1.0183
+180-210 C RMSE CO | set 1,0.53113
+180-210 C RMSE CO2 | set 1,0.13689
+180-210 C RMSE DME | set 1,0.069721
+180-210 C lowest mole fraction | set 1,-0.13712
+270-300 C RMSE H2 | set 1,1.2273
+270-300 C RMSE CO | set 1,0.55451
+270-300 C RMSE CO2 | set 1,0.17279
+270-300 C RMSE DME | set 1,0.38591
+270-300 C lowest mole fraction | set 1,0.083321
+40-60 bar RMSE H2 | set 1,2.3133
+40-60 bar RMSE CO | set 1,1.3132
+40-60 bar RMSE CO2 | set 1,0.30964
+40-60 bar RMSE DME | set 1,0.41618
+40-60 bar lowest mole fraction | set 1,0.3079
+case study RMSE | set 2,3.7715
+case study conversion A ref | set 2,42.057
+case study conversion A1 | set 2,41.661
+case study conversion B ref | set 2,17.571
+case study conversion B1 | set 2,20.458
+case study outlet H2 B ref | set 2,9.3744
+case study lowest mole fraction | set 2,0.65133
+"external, 220-260 C RMSE H2 | set 2",1.197
+"external, 220-260 C RMSE CO | set 2",0.52146
+"external, 220-260 C RMSE CO2 | set 2",0.14374
+"external, 220-260 C RMSE DME | set 2",0.077252
+"external, 220-260 C lowest mole fraction | set 2",0.0065886
+180-210 C RMSE H2 | set 2,1.0421
+180-210 C RMSE CO | set 2,0.55868
+180-210 C RMSE CO2 | set 2,0.16042
+180-210 C RMSE DME | set 2,0.066632
+180-210 C lowest mole fraction | set 2,-0.068651
+270-300 C RMSE H2 | set 2,1.11
+270-300 C RMSE CO | set 2,0.41955
+270-300 C RMSE CO2 | set 2,0.1704
+270-300 C RMSE DME | set 2,0.36517
+270-300 C lowest mole fraction | set 2,0.08169
+40-60 bar RMSE H2 | set 2,2.2932
+40-60 bar RMSE CO | set 2,1.294
+40-60 bar RMSE CO2 | set 2,0.3081
+40-60 bar RMSE DME | set 2,0.41629
+40-60 bar lowest mole fraction | set 2,0.33354
+case study RMSE | set 3,4.887
+case study conversion A ref | set 3,44.543
+case study conversion A1 | set 3,44.023
+case study conversion B ref | set 3,21.753
+case study conversion B1 | set 3,26.467
+case study outlet H2 B ref | set 3,7.4313
+case study lowest mole fraction | set 3,0.83584
+"external, 220-260 C RMSE H2 | set 3",1.1941
+"external, 220-260 C RMSE CO | set 3",0.54252
+"external, 220-260 C RMSE CO2 | set 3",0.1431
+"external, 220-260 C RMSE DME | set 3",0.067447
+"external, 220-260 C lowest mole fraction | set 3",-0.011789
+180-210 C RMSE H2 | set 3,0.80922
+180-210 C RMSE CO | set 3,0.38126
+180-210 C RMSE CO2 | set 3,0.11392
+180-210 C RMSE DME | set 3,0.05369
+180-210 C lowest mole fraction | set 3,0.023758
+270-300 C RMSE H2 | set 3,1.7616
+270-300 C RMSE CO | set 3,1.5366
+270-300 C RMSE CO2 | set 3,0.40185
+270-300 C RMSE DME | set 3,0.71681
+270-300 C lowest mole fraction | set 3,-0.013785
+40-60 bar RMSE H2 | set 3,2.3541
+40-60 bar RMSE CO | set 3,1.3205
+40-60 bar RMSE CO2 | set 3,0.3086
+40-60 bar RMSE DME | set 3,0.41589
+40-60 bar lowest mole fraction | set 3,0.30149
+case study RMSE | set 4,4.6797
+case study conversion A ref | set 4,44.732
+case study conversion A1 | set 4,44.145
+case study conversion B ref | set 4,21.6
+case study conversion B1 | set 4,25.494
+case study outlet H2 B ref | set 4,7.8061
+case study lowest mole fraction | set 4,0.86944
+"external, 220-260 C RMSE H2 | set 4",1.1248
+"external, 220-260 C RMSE CO | set 4",0.49894
+"external, 220-260 C RMSE CO2 | set 4",0.14985
+"external, 220-260 C RMSE DME | set 4",0.078382
+"external, 220-260 C lowest mole fraction | set 4",0.073557
+180-210 C RMSE H2 | set 4,0.78714
+180-210 C RMSE CO | set 4,0.35725
+180-210 C RMSE CO2 | set 4,0.18138
+180-210 C RMSE DME | set 4,0.074072
+180-210 C lowest mole fraction | set 4,-0.13051
+270-300 C RMSE H2 | set 4,1.2135
+270-300 C RMSE CO | set 4,1.179
+270-300 C RMSE CO2 | set 4,0.43604
+270-300 C RMSE DME | set 4,0.73708
+270-300 C lowest mole fraction | set 4,0.024714
+40-60 bar RMSE H2 | set 4,2.2435
+40-60 bar RMSE CO | set 4,1.2957
+40-60 bar RMSE CO2 | set 4,0.31097
+40-60 bar RMSE DME | set 4,0.41663
+40-60 bar lowest mole fraction | set 4,0.34986
+case study RMSE | set 5,7.3966
+case study conversion A ref | set 5,42.729
+case study conversion A1 | set 5,42.362
+case study conversion B ref | set 5,26.5
+case study conversion B1 | set 5,29.557
+case study outlet H2 B ref | set 5,7.564
+case study lowest mole fraction | set 5,0.28736
+"external, 220-260 C RMSE H2 | set 5",1.054
+"external, 220-260 C RMSE CO | set 5",0.49437
+"external, 220-260 C RMSE CO2 | set 5",0.16562
+"external, 220-260 C RMSE DME | set 5",0.067143
+"external, 220-260 C lowest mole fraction | set 5",0.0031698
+180-210 C RMSE H2 | set 5,0.90103
+180-210 C RMSE CO | set 5,0.41837
+180-210 C RMSE CO2 | set 5,0.14129
+180-210 C RMSE DME | set 5,0.035821
+180-210 C lowest mole fraction | set 5,-0.22609
+270-300 C RMSE H2 | set 5,0.92473
+270-300 C RMSE CO | set 5,0.60817
+270-300 C RMSE CO2 | set 5,0.30843
+270-300 C RMSE DME | set 5,0.3947
+270-300 C lowest mole fraction | set 5,0.19958
+40-60 bar RMSE H2 | set 5,2.2976
+40-60 bar RMSE CO | set 5,1.3305
+40-60 bar RMSE CO2 | set 5,0.31408
+40-60 bar RMSE DME | set 5,0.41649
+40-60 bar lowest mole fraction | set 5,0.37904
+case study RMSE | set 6,7.3707
+case study conversion A ref | set 6,42.897
+case study conversion A1 | set 6,42.521
+case study conversion B ref | set 6,26.412
+case study conversion B1 | set 6,29.659
+case study outlet H2 B ref | set 6,7.5923
+case study lowest mole fraction | set 6,0.26601
+"external, 220-260 C RMSE H2 | set 6",1.0453
+"external, 220-260 C RMSE CO | set 6",0.49264
+"external, 220-260 C RMSE CO2 | set 6",0.16458
+"external, 220-260 C RMSE DME | set 6",0.06978
+"external, 220-260 C lowest mole fraction | set 6",0.061043
+180-210 C RMSE H2 | set 6,0.8343
+180-210 C RMSE CO | set 6,0.3279
+180-210 C RMSE CO2 | set 6,0.096954
+180-210 C RMSE DME | set 6,0.057511
+180-210 C lowest mole fraction | set 6,-0.21816
+270-300 C RMSE H2 | set 6,0.88207
+270-300 C RMSE CO | set 6,0.59255
+270-300 C RMSE CO2 | set 6,0.28851
+270-300 C RMSE DME | set 6,0.4348
+270-300 C lowest mole fraction | set 6,0.14954
+40-60 bar RMSE H2 | set 6,2.2906
+40-60 bar RMSE CO | set 6,1.3323
+40-60 bar RMSE CO2 | set 6,0.31514
+40-60 bar RMSE DME | set 6,0.41661
+40-60 bar lowest mole fraction | set 6,0.38585
+case study RMSE | set 7,5.8144
+case study conversion A ref | set 7,43.729
+case study conversion A1 | set 7,43.288
+case study conversion B ref | set 7,23.913
+case study conversion B1 | set 7,27.181
+case study outlet H2 B ref | set 7,8.0374
+case study lowest mole fraction | set 7,0.42491
+"external, 220-260 C RMSE H2 | set 7",1.0957
+"external, 220-260 C RMSE CO | set 7",0.50296
+"external, 220-260 C RMSE CO2 | set 7",0.1654
+"external, 220-260 C RMSE DME | set 7",0.072371
+"external, 220-260 C lowest mole fraction | set 7",0.11302
+180-210 C RMSE H2 | set 7,0.72912
+180-210 C RMSE CO | set 7,0.28104
+180-210 C RMSE CO2 | set 7,0.12327
+180-210 C RMSE DME | set 7,0.048429
+180-210 C lowest mole fraction | set 7,-0.014905
+270-300 C RMSE H2 | set 7,0.92917
+270-300 C RMSE CO | set 7,0.62468
+270-300 C RMSE CO2 | set 7,0.23278
+270-300 C RMSE DME | set 7,0.43027
+270-300 C lowest mole fraction | set 7,0.32973
+40-60 bar RMSE H2 | set 7,2.2762
+40-60 bar RMSE CO | set 7,1.3165
+40-60 bar RMSE CO2 | set 7,0.31273
+40-60 bar RMSE DME | set 7,0.41597
+40-60 bar lowest mole fraction | set 7,0.37815
+case study RMSE | set 8,3.8615
+case study conversion A ref | set 8,42.819
+case study conversion A1 | set 8,42.431
+case study conversion B ref | set 8,19.515
+case study conversion B1 | set 8,22.692
+case study outlet H2 B ref | set 8,8.8754
+case study lowest mole fraction | set 8,0.75593
+"external, 220-260 C RMSE H2 | set 8",1.1645
+"external, 220-260 C RMSE CO | set 8",0.50601
+"external, 220-260 C RMSE CO2 | set 8",0.13935
+"external, 220-260 C RMSE DME | set 8",0.075518
+"external, 220-260 C lowest mole fraction | set 8",0.051243
+180-210 C RMSE H2 | set 8,1.0662
+180-210 C RMSE CO | set 8,0.55426
+180-210 C RMSE CO2 | set 8,0.11596
+180-210 C RMSE DME | set 8,0.093819
+180-210 C lowest mole fraction | set 8,-0.045865
+270-300 C RMSE H2 | set 8,1.465
+270-300 C RMSE CO | set 8,0.58216
+270-300 C RMSE CO2 | set 8,0.15585
+270-300 C RMSE DME | set 8,0.36197
+270-300 C lowest mole fraction | set 8,-0.55567
+40-60 bar RMSE H2 | set 8,2.2825
+40-60 bar RMSE CO | set 8,1.2885
+40-60 bar RMSE CO2 | set 8,0.30793
+40-60 bar RMSE DME | set 8,0.4174
+40-60 bar lowest mole fraction | set 8,0.31175
+case study RMSE | set 9,7.5529
+case study conversion A ref | set 9,42.588
+case study conversion A1 | set 9,42.22
+case study conversion B ref | set 9,26.663
+case study conversion B1 | set 9,29.882
+case study outlet H2 B ref | set 9,7.5121
+case study lowest mole fraction | set 9,0.32928
+"external, 220-260 C RMSE H2 | set 9",1.0542
+"external, 220-260 C RMSE CO | set 9",0.48439
+"external, 220-260 C RMSE CO2 | set 9",0.16163
+"external, 220-260 C RMSE DME | set 9",0.070445
+"external, 220-260 C lowest mole fraction | set 9",-0.0052012
+180-210 C RMSE H2 | set 9,0.9374
+180-210 C RMSE CO | set 9,0.4363
+180-210 C RMSE CO2 | set 9,0.13794
+180-210 C RMSE DME | set 9,0.043549
+180-210 C lowest mole fraction | set 9,-0.36912
+270-300 C RMSE H2 | set 9,0.88278
+270-300 C RMSE CO | set 9,0.55857
+270-300 C RMSE CO2 | set 9,0.29087
+270-300 C RMSE DME | set 9,0.38194
+270-300 C lowest mole fraction | set 9,0.22194
+40-60 bar RMSE H2 | set 9,2.286
+40-60 bar RMSE CO | set 9,1.3275
+40-60 bar RMSE CO2 | set 9,0.3144
+40-60 bar RMSE DME | set 9,0.41627
+40-60 bar lowest mole fraction | set 9,0.37969
+case study RMSE | set 10,3.8615
+case study conversion A ref | set 10,42.946
+case study conversion A1 | set 10,42.545
+case study conversion B ref | set 10,19.586
+case study conversion B1 | set 10,22.508
+case study outlet H2 B ref | set 10,9.0126
+case study lowest mole fraction | set 10,0.33512
+"external, 220-260 C RMSE H2 | set 10",1.1878
+"external, 220-260 C RMSE CO | set 10",0.51858
+"external, 220-260 C RMSE CO2 | set 10",0.14079
+"external, 220-260 C RMSE DME | set 10",0.075782
+"external, 220-260 C lowest mole fraction | set 10",-0.021537
+180-210 C RMSE H2 | set 10,1.0776
+180-210 C RMSE CO | set 10,0.50785
+180-210 C RMSE CO2 | set 10,0.13016
+180-210 C RMSE DME | set 10,0.04249
+180-210 C lowest mole fraction | set 10,-0.20936
+270-300 C RMSE H2 | set 10,1.3673
+270-300 C RMSE CO | set 10,0.56799
+270-300 C RMSE CO2 | set 10,0.16258
+270-300 C RMSE DME | set 10,0.28899
+270-300 C lowest mole fraction | set 10,-0.065491
+40-60 bar RMSE H2 | set 10,2.2982
+40-60 bar RMSE CO | set 10,1.3051
+40-60 bar RMSE CO2 | set 10,0.30926
+40-60 bar RMSE DME | set 10,0.41638
+40-60 bar lowest mole fraction | set 10,0.31597
+case study RMSE | set 11,3.6444
+case study conversion A ref | set 11,42.891
+case study conversion A1 | set 11,42.514
+case study conversion B ref | set 11,18.722
+case study conversion B1 | set 11,21.94
+case study outlet H2 B ref | set 11,9.0485
+case study lowest mole fraction | set 11,0.7779
+"external, 220-260 C RMSE H2 | set 11",1.1904
+"external, 220-260 C RMSE CO | set 11",0.52806
+"external, 220-260 C RMSE CO2 | set 11",0.14813
+"external, 220-260 C RMSE DME | set 11",0.076188
+"external, 220-260 C lowest mole fraction | set 11",-0.0066696
+180-210 C RMSE H2 | set 11,1.0901
+180-210 C RMSE CO | set 11,0.56026
+180-210 C RMSE CO2 | set 11,0.14182
+180-210 C RMSE DME | set 11,0.080894
+180-210 C lowest mole fraction | set 11,-0.12287
+270-300 C RMSE H2 | set 11,1.0756
+270-300 C RMSE CO | set 11,0.47617
+270-300 C RMSE CO2 | set 11,0.23013
+270-300 C RMSE DME | set 11,0.48106
+270-300 C lowest mole fraction | set 11,-0.051
+40-60 bar RMSE H2 | set 11,2.2888
+40-60 bar RMSE CO | set 11,1.2967
+40-60 bar RMSE CO2 | set 11,0.3086
+40-60 bar RMSE DME | set 11,0.41703
+40-60 bar lowest mole fraction | set 11,0.30879
+case study RMSE | 12 sets low,3.6444
+case study RMSE | 12 sets high,7.5529
+case study conversion A ref | 12 sets low,42.015
+case study conversion A ref | 12 sets high,44.732
+case study conversion A1 | 12 sets low,41.627
+case study conversion A1 | 12 sets high,44.145
+case study conversion B ref | 12 sets low,16.17
+case study conversion B ref | 12 sets high,26.666
+case study conversion B1 | 12 sets low,19.364
+case study conversion B1 | 12 sets high,29.882
+case study outlet H2 B ref | 12 sets low,7.4313
+case study outlet H2 B ref | 12 sets high,9.7901
+case study lowest mole fraction | 12 sets low,0.26601
+case study lowest mole fraction | 12 sets high,0.86944
+"external, 220-260 C RMSE H2 | 12 sets low",1.0453
+"external, 220-260 C RMSE H2 | 12 sets high",1.2006
+"external, 220-260 C RMSE CO | 12 sets low",0.48439
+"external, 220-260 C RMSE CO | 12 sets high",0.54252
+"external, 220-260 C RMSE CO2 | 12 sets low",0.13935
+"external, 220-260 C RMSE CO2 | 12 sets high",0.16912
+"external, 220-260 C RMSE DME | 12 sets low",0.067143
+"external, 220-260 C RMSE DME | 12 sets high",0.082413
+"external, 220-260 C lowest mole fraction | 12 sets low",-0.046887
+"external, 220-260 C lowest mole fraction | 12 sets high",0.11302
+180-210 C RMSE H2 | 12 sets low,0.72912
+180-210 C RMSE H2 | 12 sets high,1.0901
+180-210 C RMSE CO | 12 sets low,0.28104
+180-210 C RMSE CO | 12 sets high,0.56026
+180-210 C RMSE CO2 | 12 sets low,0.096954
+180-210 C RMSE CO2 | 12 sets high,0.18138
+180-210 C RMSE DME | 12 sets low,0.035821
+180-210 C RMSE DME | 12 sets high,0.093819
+180-210 C lowest mole fraction | 12 sets low,-0.36912
+180-210 C lowest mole fraction | 12 sets high,0.023758
+270-300 C RMSE H2 | 12 sets low,0.88207
+270-300 C RMSE H2 | 12 sets high,1.7616
+270-300 C RMSE CO | 12 sets low,0.41955
+270-300 C RMSE CO | 12 sets high,1.5366
+270-300 C RMSE CO2 | 12 sets low,0.15585
+270-300 C RMSE CO2 | 12 sets high,0.43604
+270-300 C RMSE DME | 12 sets low,0.28899
+270-300 C RMSE DME | 12 sets high,0.73708
+270-300 C lowest mole fraction | 12 sets low,-0.55567
+270-300 C lowest mole fraction | 12 sets high,0.32973
+40-60 bar RMSE H2 | 12 sets low,2.2435
+40-60 bar RMSE H2 | 12 sets high,2.3541
+40-60 bar RMSE CO | 12 sets low,1.2885
+40-60 bar RMSE CO | 12 sets high,1.3569
+40-60 bar RMSE CO2 | 12 sets low,0.30793
+40-60 bar RMSE CO2 | 12 sets high,0.31835
+40-60 bar RMSE DME | 12 sets low,0.41589
+40-60 bar RMSE DME | 12 sets high,0.4174
+40-60 bar lowest mole fraction | 12 sets low,0.30149
+40-60 bar lowest mole fraction | 12 sets high,0.38585

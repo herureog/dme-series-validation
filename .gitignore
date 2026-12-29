@@ -1,0 +1,6 @@
+results/
+log.txt
+__pycache__/
+*.so
+*.tmp*
+PANDUAN_PENGECEKAN.md

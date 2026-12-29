@@ -1,0 +1,257 @@
+quantity,value
+case study A ref | Graaf,43.332
+case study A ref | main,42.014
+case study A ref | 12 sets low,39.613
+case study A ref | 12 sets high,44.413
+case study A1 | Graaf,50.597
+case study A1 | main,52.196
+case study A1 | 12 sets low,50.742
+case study A1 | 12 sets high,52.088
+case study B ref | Graaf,12.958
+case study B ref | main,10.547
+case study B ref | 12 sets low,8.1553
+case study B ref | 12 sets high,18.235
+case study B1 | Graaf,25.418
+case study B1 | main,23.567
+case study B1 | 12 sets low,17.456
+case study B1 | 12 sets high,28.622
+case study RMSE | Graaf,2.6496
+case study RMSE | main,3.1987
+case study RMSE | 12 sets low,1.4729
+case study RMSE | 12 sets high,4.5778
+"external, 220-260 C RMSE H2 | Graaf",0.88253
+"external, 220-260 C RMSE H2 | main",0.96381
+"external, 220-260 C RMSE H2 | 12 sets low",0.91878
+"external, 220-260 C RMSE H2 | 12 sets high",0.98312
+"external, 220-260 C RMSE CO | Graaf",0.42599
+"external, 220-260 C RMSE CO | main",0.43935
+"external, 220-260 C RMSE CO | 12 sets low",0.38467
+"external, 220-260 C RMSE CO | 12 sets high",0.4528
+"external, 220-260 C RMSE CO2 | Graaf",0.19032
+"external, 220-260 C RMSE CO2 | main",0.15735
+"external, 220-260 C RMSE CO2 | 12 sets low",0.14897
+"external, 220-260 C RMSE CO2 | 12 sets high",0.16738
+"external, 220-260 C RMSE DME | Graaf",0.19014
+"external, 220-260 C RMSE DME | main",0.076591
+"external, 220-260 C RMSE DME | 12 sets low",0.070922
+"external, 220-260 C RMSE DME | 12 sets high",0.098398
+"external, 220-260 C RMSE MeOH | Graaf",0.21968
+"external, 220-260 C RMSE MeOH | main",0.21576
+"external, 220-260 C RMSE MeOH | 12 sets low",0.11683
+"external, 220-260 C RMSE MeOH | 12 sets high",0.22014
+180-210 C RMSE H2 | Graaf,0.70572
+180-210 C RMSE H2 | main,0.72458
+180-210 C RMSE H2 | 12 sets low,0.68638
+180-210 C RMSE H2 | 12 sets high,0.76365
+180-210 C RMSE CO | Graaf,0.25722
+180-210 C RMSE CO | main,0.2959
+180-210 C RMSE CO | 12 sets low,0.2414
+180-210 C RMSE CO | 12 sets high,0.34211
+180-210 C RMSE CO2 | Graaf,0.091698
+180-210 C RMSE CO2 | main,0.1059
+180-210 C RMSE CO2 | 12 sets low,0.09437
+180-210 C RMSE CO2 | 12 sets high,0.11125
+180-210 C RMSE DME | Graaf,0.029354
+180-210 C RMSE DME | main,0.010597
+180-210 C RMSE DME | 12 sets low,0.011144
+180-210 C RMSE DME | 12 sets high,0.029235
+180-210 C RMSE MeOH | Graaf,0.26429
+180-210 C RMSE MeOH | main,0.27525
+180-210 C RMSE MeOH | 12 sets low,0.16515
+180-210 C RMSE MeOH | 12 sets high,0.33047
+270-300 C RMSE H2 | Graaf,1.0004
+270-300 C RMSE H2 | main,0.77323
+270-300 C RMSE H2 | 12 sets low,0.58111
+270-300 C RMSE H2 | 12 sets high,0.98387
+270-300 C RMSE CO | Graaf,0.64257
+270-300 C RMSE CO | main,0.65246
+270-300 C RMSE CO | 12 sets low,0.52581
+270-300 C RMSE CO | 12 sets high,0.89898
+270-300 C RMSE CO2 | Graaf,0.29025
+270-300 C RMSE CO2 | main,0.29467
+270-300 C RMSE CO2 | 12 sets low,0.25417
+270-300 C RMSE CO2 | 12 sets high,0.38038
+270-300 C RMSE DME | Graaf,0.462
+270-300 C RMSE DME | main,0.50554
+270-300 C RMSE DME | 12 sets low,0.41925
+270-300 C RMSE DME | 12 sets high,0.64815
+270-300 C RMSE MeOH | Graaf,0.068264
+270-300 C RMSE MeOH | main,0.096358
+270-300 C RMSE MeOH | 12 sets low,0.063977
+270-300 C RMSE MeOH | 12 sets high,0.14316
+40-60 bar RMSE H2 | Graaf,1.8609
+40-60 bar RMSE H2 | main,1.662
+40-60 bar RMSE H2 | 12 sets low,1.747
+40-60 bar RMSE H2 | 12 sets high,1.9689
+40-60 bar RMSE CO | Graaf,0.35209
+40-60 bar RMSE CO | main,0.76804
+40-60 bar RMSE CO | 12 sets low,0.56375
+40-60 bar RMSE CO | 12 sets high,0.72376
+40-60 bar RMSE CO2 | Graaf,0.15403
+40-60 bar RMSE CO2 | main,0.32788
+40-60 bar RMSE CO2 | 12 sets low,0.042997
+40-60 bar RMSE CO2 | 12 sets high,0.29514
+40-60 bar RMSE DME | Graaf,0.12011
+40-60 bar RMSE DME | main,0.33697
+40-60 bar RMSE DME | 12 sets low,0.022566
+40-60 bar RMSE DME | 12 sets high,0.2897
+40-60 bar RMSE MeOH | Graaf,0.057476
+40-60 bar RMSE MeOH | main,0.28434
+40-60 bar RMSE MeOH | 12 sets low,0.088736
+40-60 bar RMSE MeOH | 12 sets high,0.20256
+CV RMSE | random | Rate estimation | H2,0.27605
+CV RMSE | random | Rate estimation | H2 low,0.20386
+CV RMSE | random | Rate estimation | H2 high,0.34896
+CV RMSE | random | Rate estimation | CO,0.16118
+CV RMSE | random | Rate estimation | CO low,0.11235
+CV RMSE | random | Rate estimation | CO high,0.20969
+CV RMSE | random | Rate estimation | CO2,0.057341
+CV RMSE | random | Rate estimation | CO2 low,0.044045
+CV RMSE | random | Rate estimation | CO2 high,0.070027
+CV RMSE | random | Rate estimation | DME,0.048388
+CV RMSE | random | Rate estimation | DME low,0.029578
+CV RMSE | random | Rate estimation | DME high,0.068784
+ratio rate estimation/Kinetic random | H2,0.59493
+ratio rate estimation/Kinetic random | H2 low,0.44767
+ratio rate estimation/Kinetic random | H2 high,0.78089
+ratio rate estimation/Kinetic random | CO,0.47448
+ratio rate estimation/Kinetic random | CO low,0.35812
+ratio rate estimation/Kinetic random | CO high,0.64953
+ratio rate estimation/Kinetic random | CO2,0.58611
+ratio rate estimation/Kinetic random | CO2 low,0.45846
+ratio rate estimation/Kinetic random | CO2 high,0.76397
+ratio rate estimation/Kinetic random | DME,0.52623
+ratio rate estimation/Kinetic random | DME low,0.33766
+ratio rate estimation/Kinetic random | DME high,0.73793
+ratio rate estimation/ANN random | H2,1.2916
+ratio rate estimation/ANN random | H2 low,1.0049
+ratio rate estimation/ANN random | H2 high,1.6023
+ratio rate estimation/ANN random | CO,1.5877
+ratio rate estimation/ANN random | CO low,1.1709
+ratio rate estimation/ANN random | CO high,2.0678
+ratio rate estimation/ANN random | CO2,1.6098
+ratio rate estimation/ANN random | CO2 low,1.4014
+ratio rate estimation/ANN random | CO2 high,1.7787
+ratio rate estimation/ANN random | DME,1.3977
+ratio rate estimation/ANN random | DME low,0.95923
+ratio rate estimation/ANN random | DME high,1.7299
+ratio rate estimation/Hybrid random | H2,1.6961
+ratio rate estimation/Hybrid random | H2 low,1.2771
+ratio rate estimation/Hybrid random | H2 high,2.1889
+ratio rate estimation/Hybrid random | CO,1.9175
+ratio rate estimation/Hybrid random | CO low,1.4375
+ratio rate estimation/Hybrid random | CO high,2.3893
+ratio rate estimation/Hybrid random | CO2,1.7373
+ratio rate estimation/Hybrid random | CO2 low,1.53
+ratio rate estimation/Hybrid random | CO2 high,1.9489
+ratio rate estimation/Hybrid random | DME,1.51
+ratio rate estimation/Hybrid random | DME low,1.2907
+ratio rate estimation/Hybrid random | DME high,1.9463
+CV RMSE | series | Rate estimation | H2,0.36942
+CV RMSE | series | Rate estimation | H2 low,0.27031
+CV RMSE | series | Rate estimation | H2 high,0.4617
+CV RMSE | series | Rate estimation | CO,0.23442
+CV RMSE | series | Rate estimation | CO low,0.15362
+CV RMSE | series | Rate estimation | CO high,0.32291
+CV RMSE | series | Rate estimation | CO2,0.078637
+CV RMSE | series | Rate estimation | CO2 low,0.051992
+CV RMSE | series | Rate estimation | CO2 high,0.10898
+CV RMSE | series | Rate estimation | DME,0.080972
+CV RMSE | series | Rate estimation | DME low,0.042153
+CV RMSE | series | Rate estimation | DME high,0.12334
+ratio rate estimation/Kinetic series | H2,0.76961
+ratio rate estimation/Kinetic series | H2 low,0.56853
+ratio rate estimation/Kinetic series | H2 high,1.0019
+ratio rate estimation/Kinetic series | CO,0.65863
+ratio rate estimation/Kinetic series | CO low,0.45484
+ratio rate estimation/Kinetic series | CO high,0.95009
+ratio rate estimation/Kinetic series | CO2,0.7426
+ratio rate estimation/Kinetic series | CO2 low,0.51625
+ratio rate estimation/Kinetic series | CO2 high,1.0433
+ratio rate estimation/Kinetic series | DME,0.80142
+ratio rate estimation/Kinetic series | DME low,0.45479
+ratio rate estimation/Kinetic series | DME high,1.1643
+ratio rate estimation/ANN series | H2,0.88112
+ratio rate estimation/ANN series | H2 low,0.69608
+ratio rate estimation/ANN series | H2 high,1.082
+ratio rate estimation/ANN series | CO,1.0916
+ratio rate estimation/ANN series | CO low,0.77953
+ratio rate estimation/ANN series | CO high,1.419
+ratio rate estimation/ANN series | CO2,1.0357
+ratio rate estimation/ANN series | CO2 low,0.80774
+ratio rate estimation/ANN series | CO2 high,1.2094
+ratio rate estimation/ANN series | DME,0.99587
+ratio rate estimation/ANN series | DME low,0.67733
+ratio rate estimation/ANN series | DME high,1.2727
+ratio rate estimation/Hybrid series | H2,1.1144
+ratio rate estimation/Hybrid series | H2 low,0.97607
+ratio rate estimation/Hybrid series | H2 high,1.2819
+ratio rate estimation/Hybrid series | CO,1.2919
+ratio rate estimation/Hybrid series | CO low,1.0108
+ratio rate estimation/Hybrid series | CO high,1.5203
+ratio rate estimation/Hybrid series | CO2,1.0696
+ratio rate estimation/Hybrid series | CO2 low,0.84836
+ratio rate estimation/Hybrid series | CO2 high,1.2594
+ratio rate estimation/Hybrid series | DME,1.1526
+ratio rate estimation/Hybrid series | DME low,0.81533
+ratio rate estimation/Hybrid series | DME high,1.419
+CV RMSE | composition | Rate estimation | H2,0.55736
+CV RMSE | composition | Rate estimation | H2 low,0.44269
+CV RMSE | composition | Rate estimation | H2 high,0.66906
+CV RMSE | composition | Rate estimation | CO,0.38453
+CV RMSE | composition | Rate estimation | CO low,0.31012
+CV RMSE | composition | Rate estimation | CO high,0.4551
+CV RMSE | composition | Rate estimation | CO2,0.13291
+CV RMSE | composition | Rate estimation | CO2 low,0.10353
+CV RMSE | composition | Rate estimation | CO2 high,0.16025
+CV RMSE | composition | Rate estimation | DME,0.13401
+CV RMSE | composition | Rate estimation | DME low,0.11189
+CV RMSE | composition | Rate estimation | DME high,0.15594
+ratio rate estimation/Kinetic composition | H2,1.031
+ratio rate estimation/Kinetic composition | H2 low,0.84701
+ratio rate estimation/Kinetic composition | H2 high,1.2624
+ratio rate estimation/Kinetic composition | CO,0.88499
+ratio rate estimation/Kinetic composition | CO low,0.73056
+ratio rate estimation/Kinetic composition | CO high,1.1214
+ratio rate estimation/Kinetic composition | CO2,0.87619
+ratio rate estimation/Kinetic composition | CO2 low,0.80419
+ratio rate estimation/Kinetic composition | CO2 high,0.99288
+ratio rate estimation/Kinetic composition | DME,0.74209
+ratio rate estimation/Kinetic composition | DME low,0.6643
+ratio rate estimation/Kinetic composition | DME high,0.86
+ratio rate estimation/ANN composition | H2,0.2782
+ratio rate estimation/ANN composition | H2 low,0.22002
+ratio rate estimation/ANN composition | H2 high,0.36983
+ratio rate estimation/ANN composition | CO,0.64627
+ratio rate estimation/ANN composition | CO low,0.52496
+ratio rate estimation/ANN composition | CO high,0.77004
+ratio rate estimation/ANN composition | CO2,0.41126
+ratio rate estimation/ANN composition | CO2 low,0.3333
+ratio rate estimation/ANN composition | CO2 high,0.50634
+ratio rate estimation/ANN composition | DME,0.92674
+ratio rate estimation/ANN composition | DME low,0.7501
+ratio rate estimation/ANN composition | DME high,1.2033
+ratio rate estimation/Hybrid composition | H2,1.0881
+ratio rate estimation/Hybrid composition | H2 low,0.89856
+ratio rate estimation/Hybrid composition | H2 high,1.3505
+ratio rate estimation/Hybrid composition | CO,0.89079
+ratio rate estimation/Hybrid composition | CO low,0.73675
+ratio rate estimation/Hybrid composition | CO high,1.1109
+ratio rate estimation/Hybrid composition | CO2,0.89154
+ratio rate estimation/Hybrid composition | CO2 low,0.83503
+ratio rate estimation/Hybrid composition | CO2 high,0.98786
+ratio rate estimation/Hybrid composition | DME,0.78269
+ratio rate estimation/Hybrid composition | DME low,0.68083
+ratio rate estimation/Hybrid composition | DME high,0.92684
+ratio rate estimation series/random | H2,1.3383
+ratio rate estimation series/random | H2 low,1.2394
+ratio rate estimation series/random | H2 high,1.4456
+ratio rate estimation series/random | CO,1.4544
+ratio rate estimation series/random | CO low,1.2696
+ratio rate estimation series/random | CO high,1.5977
+ratio rate estimation series/random | CO2,1.3714
+ratio rate estimation series/random | CO2 low,1.1122
+ratio rate estimation series/random | CO2 high,1.6223
+ratio rate estimation series/random | DME,1.6734
+ratio rate estimation series/random | DME low,1.2617
+ratio rate estimation series/random | DME high,1.913

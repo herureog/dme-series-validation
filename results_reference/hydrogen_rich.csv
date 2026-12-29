@@ -1,0 +1,32 @@
+quantity,value
+hydrogen-rich | Graaf | space time factor,1.5188
+hydrogen-rich | Graaf | RMSE MeOH,3.7003
+hydrogen-rich | Graaf | RMSE DME,0.53839
+hydrogen-rich | Graaf | RMSE total,2.8614
+hydrogen-rich | Graaf | DME at CO2/COx 0,19.027
+hydrogen-rich | Graaf | CO2/COx of highest MeOH,0.5
+"hydrogen-rich | Graaf, series effect | space time factor",1.4417
+"hydrogen-rich | Graaf, series effect | RMSE MeOH",4.0107
+"hydrogen-rich | Graaf, series effect | RMSE DME",0.56787
+"hydrogen-rich | Graaf, series effect | RMSE total",3.1757
+"hydrogen-rich | Graaf, series effect | DME at CO2/COx 0",18.643
+"hydrogen-rich | Graaf, series effect | CO2/COx of highest MeOH",0.5
+hydrogen-rich | Froment | space time factor,3.8206
+hydrogen-rich | Froment | RMSE MeOH,8.8232
+hydrogen-rich | Froment | RMSE DME,3.4393
+hydrogen-rich | Froment | RMSE total,2.1392
+hydrogen-rich | Froment | DME at CO2/COx 0,23.091
+hydrogen-rich | Froment | CO2/COx of highest MeOH,0.6
+hydrogen-rich | Graaf | RMSE DME low,0.5336
+hydrogen-rich | Graaf | RMSE DME high,1.8878
+hydrogen-rich | Froment | RMSE DME low,2.6495
+hydrogen-rich | Froment | RMSE DME high,4.0763
+hydrogen-rich | samples (%) with lower DME error for Graaf,100
+hydrogen-rich | ANN outlet H2 (mol%) at CO2/COx 0.2,48.584
+hydrogen-rich | Graaf outlet H2 (mol%) at CO2/COx 0.2,67.299
+hydrogen-rich | ANN H/C at CO2/COx 0.2,5.3033
+hydrogen-rich | Graaf H/C at CO2/COx 0.2,8.9496
+"hydrogen-rich | ANN H/C, 12 sets low",5.2716
+"hydrogen-rich | ANN H/C, 12 sets high",5.4283
+"hydrogen-rich | ANN outlet H2, 12 sets low",46.838
+"hydrogen-rich | ANN outlet H2, 12 sets high",50.047

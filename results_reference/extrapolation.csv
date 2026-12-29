@@ -1,0 +1,99 @@
+quantity,value
+180-210 C (n=8) | Graaf | RMSE H2,0.7057
+180-210 C (n=8) | Graaf | RMSE CO,0.2572
+180-210 C (n=8) | Graaf | RMSE CO2,0.0917
+180-210 C (n=8) | Graaf | RMSE DME,0.02935
+"180-210 C (n=8) | Graaf, series effect | RMSE H2",0.6911
+"180-210 C (n=8) | Graaf, series effect | RMSE CO",0.2863
+"180-210 C (n=8) | Graaf, series effect | RMSE CO2",0.09809
+"180-210 C (n=8) | Graaf, series effect | RMSE DME",0.06116
+180-210 C (n=8) | Froment | RMSE H2,0.7902
+180-210 C (n=8) | Froment | RMSE CO,0.307
+180-210 C (n=8) | Froment | RMSE CO2,0.1067
+180-210 C (n=8) | Froment | RMSE DME,0.05559
+180-210 C (n=8) | ANN | RMSE H2,0.8272
+180-210 C (n=8) | ANN | RMSE CO,0.3912
+180-210 C (n=8) | ANN | RMSE CO2,0.09548
+180-210 C (n=8) | ANN | RMSE DME,0.03815
+180-210 C (n=8) | Hybrid | RMSE H2,0.8133
+180-210 C (n=8) | Hybrid | RMSE CO,0.212
+180-210 C (n=8) | Hybrid | RMSE CO2,0.07855
+180-210 C (n=8) | Hybrid | RMSE DME,0.06769
+180-210 C | Graaf | RMSE DME 95 % low,0.01407
+180-210 C | Graaf | RMSE DME 95 % high,0.05574
+180-210 C | Froment | RMSE DME 95 % low,0.03411
+180-210 C | Froment | RMSE DME 95 % high,0.08779
+180-210 C | samples (%) with lower DME error for Froment,0.5
+"180-210 C | ANN, 12 sets | RMSE DME low",0.02896
+"180-210 C | ANN, 12 sets | RMSE DME high",0.1055
+"180-210 C | Hybrid, 12 sets | RMSE DME low",0.03611
+"180-210 C | Hybrid, 12 sets | RMSE DME high",0.07879
+"180-210 C | ANN, 12 sets | RMSE CO low",0.2574
+"180-210 C | ANN, 12 sets | RMSE CO high",0.546
+270-300 C (n=8) | Graaf | RMSE H2,1
+270-300 C (n=8) | Graaf | RMSE CO,0.6426
+270-300 C (n=8) | Graaf | RMSE CO2,0.2902
+270-300 C (n=8) | Graaf | RMSE DME,0.462
+"270-300 C (n=8) | Graaf, series effect | RMSE H2",0.9054
+"270-300 C (n=8) | Graaf, series effect | RMSE CO",0.6938
+"270-300 C (n=8) | Graaf, series effect | RMSE CO2",0.3094
+"270-300 C (n=8) | Graaf, series effect | RMSE DME",0.5021
+270-300 C (n=8) | Froment | RMSE H2,1.273
+270-300 C (n=8) | Froment | RMSE CO,0.8635
+270-300 C (n=8) | Froment | RMSE CO2,0.3454
+270-300 C (n=8) | Froment | RMSE DME,0.2886
+270-300 C (n=8) | ANN | RMSE H2,1.372
+270-300 C (n=8) | ANN | RMSE CO,1.231
+270-300 C (n=8) | ANN | RMSE CO2,0.4997
+270-300 C (n=8) | ANN | RMSE DME,0.6855
+270-300 C (n=8) | Hybrid | RMSE H2,1.199
+270-300 C (n=8) | Hybrid | RMSE CO,0.4709
+270-300 C (n=8) | Hybrid | RMSE CO2,0.1574
+270-300 C (n=8) | Hybrid | RMSE DME,0.3849
+270-300 C | Graaf | RMSE DME 95 % low,0.3959
+270-300 C | Graaf | RMSE DME 95 % high,0.634
+270-300 C | Froment | RMSE DME 95 % low,0.2531
+270-300 C | Froment | RMSE DME 95 % high,0.3754
+270-300 C | samples (%) with lower DME error for Froment,100
+"270-300 C | ANN, 12 sets | RMSE DME low",0.5097
+"270-300 C | ANN, 12 sets | RMSE DME high",1.146
+"270-300 C | Hybrid, 12 sets | RMSE DME low",0.3834
+"270-300 C | Hybrid, 12 sets | RMSE DME high",0.4072
+"270-300 C | ANN, 12 sets | RMSE CO low",1.139
+"270-300 C | ANN, 12 sets | RMSE CO high",2.419
+40-60 bar (n=4) | Graaf | RMSE H2,1.861
+40-60 bar (n=4) | Graaf | RMSE CO,0.3521
+40-60 bar (n=4) | Graaf | RMSE CO2,0.154
+40-60 bar (n=4) | Graaf | RMSE DME,0.1201
+"40-60 bar (n=4) | Graaf, series effect | RMSE H2",1.599
+"40-60 bar (n=4) | Graaf, series effect | RMSE CO",0.1782
+"40-60 bar (n=4) | Graaf, series effect | RMSE CO2",0.1701
+"40-60 bar (n=4) | Graaf, series effect | RMSE DME",0.1773
+40-60 bar (n=4) | Froment | RMSE H2,2.149
+40-60 bar (n=4) | Froment | RMSE CO,1.119
+40-60 bar (n=4) | Froment | RMSE CO2,0.2224
+40-60 bar (n=4) | Froment | RMSE DME,0.2189
+40-60 bar (n=4) | ANN | RMSE H2,1.906
+40-60 bar (n=4) | ANN | RMSE CO,1.31
+40-60 bar (n=4) | ANN | RMSE CO2,0.308
+40-60 bar (n=4) | ANN | RMSE DME,0.4159
+40-60 bar (n=4) | Hybrid | RMSE H2,2.025
+40-60 bar (n=4) | Hybrid | RMSE CO,0.5778
+40-60 bar (n=4) | Hybrid | RMSE CO2,0.05157
+40-60 bar (n=4) | Hybrid | RMSE DME,0.02736
+40-60 bar | Graaf | RMSE DME 95 % low,0.03461
+40-60 bar | Graaf | RMSE DME 95 % high,0.428
+40-60 bar | Froment | RMSE DME 95 % low,0.1899
+40-60 bar | Froment | RMSE DME 95 % high,0.2765
+40-60 bar | samples (%) with lower DME error for Froment,18
+"40-60 bar | ANN, 12 sets | RMSE DME low",0.4159
+"40-60 bar | ANN, 12 sets | RMSE DME high",0.4353
+"40-60 bar | Hybrid, 12 sets | RMSE DME low",0.01762
+"40-60 bar | Hybrid, 12 sets | RMSE DME high",0.03294
+"40-60 bar | ANN, 12 sets | RMSE CO low",1.218
+"40-60 bar | ANN, 12 sets | RMSE CO high",1.334
+temperature of highest DME at 0.2 slpm | Graaf,280
+"temperature of highest DME at 0.2 slpm | Graaf, series effect",278
+temperature of highest DME at 0.2 slpm | Froment,280
+temperature of highest DME at 0.2 slpm | ANN,288
+temperature of highest DME at 0.2 slpm | Hybrid,280

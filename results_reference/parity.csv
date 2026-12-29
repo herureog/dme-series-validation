@@ -1,0 +1,5 @@
+species,data,n,RMSE (mol%),mean residual (mol%),R2,share within 20 % (%),lowest,highest
+DME,regression,180,0.088,-0.011,0.985,76.667,0.066,4.267
+DME,external,11,0.190,0.136,0.968,100.000,0.190,3.730
+CO,regression,240,0.335,0.089,0.994,100.000,2.248,15.536
+CO,external,11,0.426,-0.075,0.969,100.000,7.090,15.200

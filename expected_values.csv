@@ -1,0 +1,209 @@
+place,quantity,manuscript
+Table 3,AIC | Graaf + Bercic | independent,-326.0
+Table 3,AIC | Graaf + Bercic | series effect,-1172.5
+Table 3,AIC | Graaf 1990 + Bercic | independent,-315.3
+Table 3,AIC | Graaf 1990 + Bercic | series effect,-1115.4
+Table 3,AIC | Graaf + second order | independent,-71.1
+Table 3,AIC | Graaf + second order | series effect,-1088.7
+Table 3,AIC | Froment + Bercic | independent,187.6
+Table 3,AIC | Froment + Bercic | series effect,-973.9
+Table 3,AIC | Froment + second order | independent,68.4
+Table 3,AIC | Froment + second order | series effect,-1020.4
+3.1,AIC difference Froment-Graaf | independent,514
+3.1,AIC difference Froment-Graaf | series effect,199
+3.1,bootstrap samples (%) with lower AIC for Graaf,100
+3.1,series share of error variance (%) | H2,89
+3.1,series share of error variance (%) | CO,87
+3.1,series share of error variance (%) | CO2,76
+3.1,series share of error variance (%) | DME,76
+3.1,series with residuals of one sign | DME,13
+3.1,series with residuals of one sign | CO,26
+Table 4,lnk_CO2 | estimate,-0.46
+Table 4,lnk_CO2 | conventional low,-0.59
+Table 4,lnk_CO2 | conventional high,-0.32
+Table 4,lnk_CO2 | bootstrap low,-1.67
+Table 4,lnk_CO2 | bootstrap high,0.06
+Table 4,lnk_CO2 | width ratio,6.4
+Table 4,"lnk_CO2 | estimate, series effect",-0.01
+Table 4,E_CO2 | estimate,67
+Table 4,E_CO2 | conventional low,47
+Table 4,E_CO2 | conventional high,87
+Table 4,E_CO2 | bootstrap low,-11
+Table 4,E_CO2 | bootstrap high,102
+Table 4,E_CO2 | width ratio,2.8
+Table 4,"E_CO2 | estimate, series effect",70
+Table 4,lnk_CO | estimate,-0.91
+Table 4,lnk_CO | conventional low,-0.95
+Table 4,lnk_CO | conventional high,-0.86
+Table 4,lnk_CO | bootstrap low,-1.09
+Table 4,lnk_CO | bootstrap high,-0.56
+Table 4,lnk_CO | width ratio,5.7
+Table 4,"lnk_CO | estimate, series effect",-0.92
+Table 4,E_CO | estimate,86
+Table 4,E_CO | conventional low,79
+Table 4,E_CO | conventional high,93
+Table 4,E_CO | bootstrap low,75
+Table 4,E_CO | bootstrap high,96
+Table 4,E_CO | width ratio,1.6
+Table 4,"E_CO | estimate, series effect",87
+Table 4,lnk_WGS | estimate,0.74
+Table 4,lnk_WGS | conventional low,0.61
+Table 4,lnk_WGS | conventional high,0.86
+Table 4,lnk_WGS | bootstrap low,0.25
+Table 4,lnk_WGS | bootstrap high,1.05
+Table 4,lnk_WGS | width ratio,3.2
+Table 4,"lnk_WGS | estimate, series effect",0.75
+Table 4,E_WGS | estimate,109
+Table 4,E_WGS | conventional low,90
+Table 4,E_WGS | conventional high,129
+Table 4,E_WGS | bootstrap low,94
+Table 4,E_WGS | bootstrap high,138
+Table 4,E_WGS | width ratio,1.2
+Table 4,"E_WGS | estimate, series effect",111
+Table 4,lnk_DME | estimate,5.37
+Table 4,lnk_DME | conventional low,5.24
+Table 4,lnk_DME | conventional high,5.49
+Table 4,lnk_DME | bootstrap low,5.06
+Table 4,lnk_DME | bootstrap high,5.59
+Table 4,lnk_DME | width ratio,2.1
+Table 4,"lnk_DME | estimate, series effect",5.58
+Table 4,E_DME | estimate,176
+Table 4,E_DME | conventional low,157
+Table 4,E_DME | conventional high,196
+Table 4,E_DME | bootstrap low,152
+Table 4,E_DME | bootstrap high,204
+Table 4,E_DME | width ratio,1.3
+Table 4,"E_DME | estimate, series effect",136
+Table 5,CV RMSE | random | Kinetic | H2,0.464
+Table 5,CV RMSE | random | Kinetic | CO,0.340
+Table 5,CV RMSE | random | Kinetic | CO2,0.098
+Table 5,CV RMSE | random | Kinetic | DME,0.092
+Table 5,CV RMSE | random | ANN | H2,0.214
+Table 5,CV RMSE | random | ANN | CO,0.102
+Table 5,CV RMSE | random | ANN | CO2,0.036
+Table 5,CV RMSE | random | ANN | DME,0.035
+Table 5,CV RMSE | random | Hybrid | H2,0.163
+Table 5,CV RMSE | random | Hybrid | CO,0.084
+Table 5,CV RMSE | random | Hybrid | CO2,0.033
+Table 5,CV RMSE | random | Hybrid | DME,0.032
+Table 5,CV RMSE | series | Kinetic | H2,0.480
+Table 5,CV RMSE | series | Kinetic | CO,0.356
+Table 5,CV RMSE | series | Kinetic | CO2,0.106
+Table 5,CV RMSE | series | Kinetic | DME,0.101
+Table 5,CV RMSE | series | ANN | H2,0.419
+Table 5,CV RMSE | series | ANN | CO,0.215
+Table 5,CV RMSE | series | ANN | CO2,0.076
+Table 5,CV RMSE | series | ANN | DME,0.081
+Table 5,CV RMSE | series | Hybrid | H2,0.331
+Table 5,CV RMSE | series | Hybrid | CO,0.181
+Table 5,CV RMSE | series | Hybrid | CO2,0.074
+Table 5,CV RMSE | series | Hybrid | DME,0.070
+Table 5,CV RMSE | composition | Kinetic | H2,0.541
+Table 5,CV RMSE | composition | Kinetic | CO,0.434
+Table 5,CV RMSE | composition | Kinetic | CO2,0.152
+Table 5,CV RMSE | composition | Kinetic | DME,0.181
+Table 5,CV RMSE | composition | ANN | H2,2.003
+Table 5,CV RMSE | composition | ANN | CO,0.595
+Table 5,CV RMSE | composition | ANN | CO2,0.323
+Table 5,CV RMSE | composition | ANN | DME,0.145
+Table 5,CV RMSE | composition | Hybrid | H2,0.512
+Table 5,CV RMSE | composition | Hybrid | CO,0.432
+Table 5,CV RMSE | composition | Hybrid | CO2,0.149
+Table 5,CV RMSE | composition | Hybrid | DME,0.171
+3.3,ratio ANN series/random | DME,2.3
+3.3,ratio ANN series/random | DME low,1.8
+3.3,ratio ANN series/random | DME high,2.8
+3.3,ratio ANN/kinetic series | DME,0.80
+3.3,ratio ANN/kinetic series | DME low,0.58
+3.3,ratio ANN/kinetic series | DME high,1.00
+3.3,ratio ANN/kinetic series | CO,0.60
+3.3,ratio ANN/kinetic series | CO low,0.43
+3.3,ratio ANN/kinetic series | CO high,0.84
+3.3,ratio ANN/kinetic composition | DME,0.80
+3.3,ratio ANN/kinetic composition | DME low,0.59
+3.3,ratio ANN/kinetic composition | DME high,1.06
+3.3,ratio ANN/kinetic composition | H2,3.7
+3.3,ratio ANN/kinetic composition | H2 low,2.6
+3.3,ratio ANN/kinetic composition | H2 high,5.2
+3.3,ratio hybrid/kinetic series | DME,0.70
+3.3,ratio hybrid/kinetic series | DME low,0.52
+3.3,ratio hybrid/kinetic series | DME high,0.86
+3.3,ratio ANN/kinetic random | DME,0.38
+3.3,ratio hybrid/kinetic composition | DME,0.95
+"3.2, 3.3","external RMSE | kinetic, independent | MeOH",0.220
+"3.2, 3.3","external RMSE | kinetic, series effect | MeOH",0.188
+"3.2, 3.3","external RMSE | kinetic, independent | DME",0.190
+"3.2, 3.3","external RMSE | kinetic, series effect | DME",0.282
+"3.2, 3.3",external RMSE | hybrid | DME,0.099
+"3.2, 3.3",external RMSE | ANN | DME,0.082
+"3.2, 3.3",external RMSE | hybrid | H2,1.225
+"3.2, 3.3",external RMSE | ANN | H2,0.847
+"3.2, 3.3","external RMSE | kinetic, independent | H2",0.883
+Table 6,case study | Lumped model | A ref,40.3
+Table 6,case study | Lumped model | A1,56.2
+Table 6,case study | Lumped model | B ref,9.3
+Table 6,case study | Lumped model | B1,18.4
+Table 6,case study | Lumped model | RMSE,5.4
+Table 6,case study | Graaf | A ref,43.3
+Table 6,case study | Graaf | A1,50.6
+Table 6,case study | Graaf | B ref,13.0
+Table 6,case study | Graaf | B1,25.4
+Table 6,case study | Graaf | RMSE,2.6
+Table 6,"case study | Graaf, series effect | A ref",44.9
+Table 6,"case study | Graaf, series effect | A1",50.0
+Table 6,"case study | Graaf, series effect | B ref",14.4
+Table 6,"case study | Graaf, series effect | B1",26.0
+Table 6,"case study | Graaf, series effect | RMSE",3.0
+Table 6,case study | Froment | A ref,43.1
+Table 6,case study | Froment | A1,51.5
+Table 6,case study | Froment | B ref,31.4
+Table 6,case study | Froment | B1,30.5
+Table 6,case study | Froment | RMSE,9.3
+Table 6,case study | ANN | A ref,41.0
+Table 6,case study | ANN | A1,40.5
+Table 6,case study | ANN | B ref,20.6
+Table 6,case study | ANN | B1,25.4
+Table 6,case study | ANN | RMSE,4.9
+Table 6,case study | Hybrid | A ref,40.0
+Table 6,case study | Hybrid | A1,46.6
+Table 6,case study | Hybrid | B ref,11.4
+Table 6,case study | Hybrid | B1,23.6
+Table 6,case study | Hybrid | RMSE,2.1
+3.4,case study | ANN outlet H2 (mol%) | B ref,22.0
+3.4,case study | Graaf | B ref low,12.4
+3.4,case study | Graaf | B ref high,14.2
+3.4,optimum CZA fraction | Graaf,0.33
+3.4,optimum CZA fraction | low,0.30
+3.4,optimum CZA fraction | high,0.36
+3.4,optimum CZA fraction | series effect,0.32
+3.4,within 1 point | low,0.26
+3.4,within 1 point | high,0.41
+Table 5,CV RMSE | random | Balanced ANN | H2,0.184
+Table 5,CV RMSE | random | Balanced ANN | CO,0.104
+Table 5,CV RMSE | random | Balanced ANN | CO2,0.037
+Table 5,CV RMSE | random | Balanced ANN | DME,0.030
+Table 5,CV RMSE | series | Balanced ANN | H2,0.381
+Table 5,CV RMSE | series | Balanced ANN | CO,0.246
+Table 5,CV RMSE | series | Balanced ANN | CO2,0.093
+Table 5,CV RMSE | series | Balanced ANN | DME,0.108
+Table 5,CV RMSE | composition | Balanced ANN | H2,0.606
+Table 5,CV RMSE | composition | Balanced ANN | CO,0.546
+Table 5,CV RMSE | composition | Balanced ANN | CO2,0.204
+Table 5,CV RMSE | composition | Balanced ANN | DME,0.187
+3.3,ratio ANN/kinetic composition | CO,1.4
+3.3,ratio ANN/kinetic composition | CO low,1.0
+3.3,ratio ANN/kinetic composition | CO high,1.9
+3.3,ratio ANN/kinetic composition | CO2,2.1
+3.3,ratio ANN/kinetic composition | CO2 low,1.7
+3.3,ratio ANN/kinetic composition | CO2 high,2.8
+3.3,ratio balanced ANN/ANN composition | DME,1.3
+3.3,ratio balanced ANN/ANN composition | DME low,1.1
+3.3,ratio balanced ANN/ANN composition | DME high,1.6
+3.3,ratio balanced ANN series/random | DME,3.6
+3.3,ratio balanced ANN series/random | DME low,2.5
+3.3,ratio balanced ANN series/random | DME high,4.6
+Table 6,case study | Balanced ANN | A ref,43.6
+Table 6,case study | Balanced ANN | A1,43.2
+Table 6,case study | Balanced ANN | B ref,18.8
+Table 6,case study | Balanced ANN | B1,22.2
+Table 6,case study | Balanced ANN | RMSE,3.6

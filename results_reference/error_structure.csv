@@ -1,0 +1,49 @@
+quantity,value
+correlation of residuals | H2 and CO,0.66843
+correlation of residuals | H2 and CO2,-0.35753
+correlation of residuals | CO and CO2,-0.77766
+correlation of residuals | H2 and DME,-0.55833
+correlation of residuals | CO and DME,-0.8533
+correlation of residuals | CO2 and DME,0.87848
+"AIC | full covariance, independent | Graaf + Bercic",-1207.7
+"lnk_CO2 | full covariance, independent | Graaf + Bercic",-0.90311
+"E_CO2 | full covariance, independent | Graaf + Bercic",53.481
+"lnk_WGS | full covariance, independent | Graaf + Bercic",0.51542
+"E_WGS | full covariance, independent | Graaf + Bercic",102.13
+"lnk_DME | full covariance, independent | Graaf + Bercic",5.3921
+"E_DME | full covariance, independent | Graaf + Bercic",153.28
+"lnk_CO | full covariance, independent | Graaf + Bercic",-0.78877
+"E_CO | full covariance, independent | Graaf + Bercic",91.955
+"AIC | full covariance, independent | Froment + Bercic",-997.49
+"lnk_CO2 | full covariance, independent | Froment + Bercic",14.73
+"E_CO2 | full covariance, independent | Froment + Bercic",17.878
+"lnk_WGS | full covariance, independent | Froment + Bercic",6.1506
+"E_WGS | full covariance, independent | Froment + Bercic",73.423
+"lnk_DME | full covariance, independent | Froment + Bercic",5.4158
+"E_DME | full covariance, independent | Froment + Bercic",152.86
+"AIC difference Froment-Graaf | full covariance, independent",210.17
+"AIC | full covariance, series effect | Graaf + Bercic",-2227.3
+"lnk_CO2 | full covariance, series effect | Graaf + Bercic",-0.18566
+"E_CO2 | full covariance, series effect | Graaf + Bercic",59.452
+"lnk_WGS | full covariance, series effect | Graaf + Bercic",0.89204
+"E_WGS | full covariance, series effect | Graaf + Bercic",98.767
+"lnk_DME | full covariance, series effect | Graaf + Bercic",5.447
+"E_DME | full covariance, series effect | Graaf + Bercic",140.68
+"lnk_CO | full covariance, series effect | Graaf + Bercic",-0.9476
+"E_CO | full covariance, series effect | Graaf + Bercic",97.571
+"AIC | full covariance, series effect | Froment + Bercic",-2131.1
+"lnk_CO2 | full covariance, series effect | Froment + Bercic",14.789
+"E_CO2 | full covariance, series effect | Froment + Bercic",4.0606
+"lnk_WGS | full covariance, series effect | Froment + Bercic",6.1372
+"E_WGS | full covariance, series effect | Froment + Bercic",76.222
+"lnk_DME | full covariance, series effect | Froment + Bercic",5.5395
+"E_DME | full covariance, series effect | Froment + Bercic",149.48
+"AIC difference Froment-Graaf | full covariance, series effect",96.145
+part of the variance between series due to feed and bed | H2,0.4481
+correlation of mean residuals at two flows of one series (n = 8) | H2,0.91199
+part of the variance between series due to feed and bed | CO,0.60923
+correlation of mean residuals at two flows of one series (n = 8) | CO,0.97751
+part of the variance between series due to feed and bed | CO2,0.53158
+correlation of mean residuals at two flows of one series (n = 8) | CO2,0.95797
+part of the variance between series due to feed and bed | DME,0.66319
+correlation of mean residuals at two flows of one series (n = 8) | DME,0.97088
