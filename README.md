@@ -1,6 +1,6 @@
 # Kinetic, neural network and hybrid modeling of direct dimethyl ether synthesis: effect of feed series on validation and number of experiments
 
-Code and data for: A.W. Budiman, H. Susanto, "Kinetic, neural network and hybrid modeling of direct dimethyl ether synthesis: effect of feed series on validation and number of experiments" (manuscript).
+Code and data for: A.W. Budiman, H. Susanto, T.S. Siadari, "Kinetic, neural network and hybrid modeling of direct dimethyl ether synthesis: effect of feed series on validation and number of experiments" (manuscript).
 
 ## Requirements
 
